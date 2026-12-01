@@ -16,6 +16,8 @@
 
 ### G.A.M.M.A Fixes
 * **[GAMMA Fix: Fanatic Tutorial / Training Day](/../../releases/tag/fanatic-fix)** - Fixes 0.9.5 GAMMA bug of Training Day not working correctly.
+* **[GAMMA Fix: LMG Fixes](/../../releases/tag/lmg-fix)** - Makes LMGs operate normally and NPCs to jump out of them when threatened.
+
 
 ### Mods only working with G.A.M.M.A
 * **[GAMMA: Craftable Firestarter Kit](/../../releases/tag/firestarter-recipe)** - Simple mod adding Firestarter Recipe.
