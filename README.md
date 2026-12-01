@@ -11,7 +11,6 @@
 * **[UI Fixes](/../../releases/tag/ui-fixes)** - Small project to fix several UI bugs and issues from Default Anomaly. Fixes them in GAMMA as well.
 
 ### Currently Testing
-* **[GAMMA: BHS UI Update Lock](/../../releases/tag/BHS-update-lock)** - Throttles BHS UI Update.
 * **[Dynamic Inventory Stacker](/../../releases/tag/DRAS)** - Iterates inventory in stacks instead of individual items one-by-one.
 * **[LMG Fixes](/../../releases/tag/lmg-fixes)** - Makes LMGs operate normally and NPCs to jump out of them when threatened.
 
@@ -43,6 +42,7 @@
 * **[GAMMA: Autolit Campfires](/../../releases/tag/autolit-campfires)** -  Fixes several issues with campfires by forcing selected campfires to be on permanently.
 * **[GAMMA: Better One Shot protection](/../../releases/tag/bhs-osp)** - Improves and makes one-shot protection more consistent. Fixes Hideout Furniture killing player with collisions.
 * **[GAMMA: Better Knife Skinning](/../../releases/tag/skinning)** - Improves knife skinning to use dynamic tables and fix UI bugs.
+* **[GAMMA: BHS UI Update Lock](/../../releases/tag/BHS-update-lock)** - Throttles BHS UI Update.
 * **[GAMMA: HUB Tweaks](/../../releases/tag/hub_tweaks)** - Some edits to animpoints to make them dynamic with time of day and make Skadovsk/Yanov less crowded for +Fps
 
 
