@@ -12,7 +12,6 @@
 
 ### Currently Testing
 * **[Dynamic Inventory Stacker](/../../releases/tag/DRAS)** - Iterates inventory in stacks instead of individual items one-by-one.
-* **[LMG Fixes](/../../releases/tag/lmg-fixes)** - Makes LMGs operate normally and NPCs to jump out of them when threatened.
 
 ### G.A.M.M.A Fixes
 * **[GAMMA Fix: Fanatic Tutorial / Training Day](/../../releases/tag/fanatic-fix)** - Fixes 0.9.5 GAMMA bug of Training Day not working correctly.
@@ -45,11 +44,12 @@
 * **[GAMMA: BHS UI Update Lock](/../../releases/tag/BHS-update-lock)** - Throttles BHS UI Update.
 * **[GAMMA: HUB Tweaks](/../../releases/tag/hub_tweaks)** - Some edits to animpoints to make them dynamic with time of day and make Skadovsk/Yanov less crowded for +Fps
 
-
 * **[GAMMA Fix: All Transitions](/../../releases/tag/all-transitions)** - Fixes 0.9.5 GAMMA bug of Transitions not working correctly. Includes all maps instead of just Cordon.
 * **[GAMMA Fix: Cordon Transitions](/../../releases/tag/cordon-transitions)** - Fixes 0.9.5 GAMMA bug of Cordon Transitions not working correctly.
 * **[GAMMA Fix: Hideout Furniture Beds](/../../releases/tag/bed-rest-fix)** - Fixes broken Comfort system in GAMMA for Placable Beds.
 * **[GAMMA Fix: NPC Loot Claim Remade](/../../releases/tag/loot-claim-remade)** - Fixes incomplete/buggy logic of default "G.A.M.M.A. NPC Loot Claim Remade".
+
+* **[LMG Fixes](/../../releases/tag/lmg-fixes)** - Makes LMGs operate normally and NPCs to jump out of them when threatened.
 
 
 
