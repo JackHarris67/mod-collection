@@ -12,6 +12,7 @@
 
 ### Currently Testing
 * **[Dynamic Inventory Stacker](/../../releases/tag/DRAS)** - Iterates inventory in stacks instead of individual items one-by-one.
+* **[GAMMA: Tooltip Fix](/../../releases/tag/tooltip-fix)** - Fixes tooltip for items not properly resizing and cutting off descriptions when holding CTRL.
 
 ### G.A.M.M.A Fixes
 * **[GAMMA Fix: Fanatic Tutorial / Training Day](/../../releases/tag/fanatic-fix)** - Fixes 0.9.5 GAMMA bug of Training Day not working correctly.
