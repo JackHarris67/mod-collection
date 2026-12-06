@@ -12,7 +12,6 @@
 
 ### Currently Testing
 * **[Dynamic Inventory Stacker](/../../releases/tag/DRAS)** - Iterates inventory in stacks instead of individual items one-by-one.
-* **[GAMMA: Tooltip Fix](/../../releases/tag/tooltip-fix)** - Fixes tooltip for items not properly resizing and cutting off descriptions when holding CTRL.
 
 ### G.A.M.M.A Fixes
 * **[GAMMA Fix: Fanatic Tutorial / Training Day](/../../releases/tag/fanatic-fix)** - Fixes 0.9.5 GAMMA bug of Training Day not working correctly.
@@ -49,6 +48,7 @@
 * **[GAMMA Fix: Cordon Transitions](/../../releases/tag/cordon-transitions)** - Fixes 0.9.5 GAMMA bug of Cordon Transitions not working correctly.
 * **[GAMMA Fix: Hideout Furniture Beds](/../../releases/tag/bed-rest-fix)** - Fixes broken Comfort system in GAMMA for Placable Beds.
 * **[GAMMA Fix: NPC Loot Claim Remade](/../../releases/tag/loot-claim-remade)** - Fixes incomplete/buggy logic of default "G.A.M.M.A. NPC Loot Claim Remade".
+* **[GAMMA Fix: Tooltip Fix](/../../releases/tag/tooltip-fix)** - Fixes tooltip for items not properly resizing and cutting off descriptions when holding CTRL.
 
 * **[LMG Fixes](/../../releases/tag/lmg-fixes)** - Makes LMGs operate normally and NPCs to jump out of them when threatened.
 
