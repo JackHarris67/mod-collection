@@ -57,3 +57,4 @@
 ### Modding Tools
 * **[Animpoint Scan](/../../releases/tag/animpoint-scan)** - Tool to scan animpoints within 10m on Y press.
 * **[Garbage Collector Profiler](/../../releases/tag/gc-profiler)** - Tool for measuring and diagnosing LUA Garbage Collector to troubleshoot scripts generating LUA Garbage.
+* **[Smart Studio](/../../releases/tag/smart-studio)** - Cannibalized all my tools to make real time tool for making and measuring new Beh/Animpoints at smarts.
