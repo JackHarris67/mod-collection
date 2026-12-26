@@ -25,6 +25,7 @@
 * **[GAMMA: IED by Hotkey](/../../releases/tag/IED-hotkey)** - Simple script to use dedicated Hotkey to pick a Mine without opening Inventory in GAMMA.
 * **[GAMMA: Inverted NPC Loot Claim Remade](/../../releases/tag/inverted_loot_claim)** - Took "Loot Claim" and made it so Player protects his kills while other NPCs only loot theirs.
 * **[GAMMA: Perkifact Rebalance + Passive Artefact Detect module](/../../releases/tag/perkifacts-rebalance)** - Rebalances and Fixes broken Perkifacts in GAMMA. Read the Description for details.
+* **[GAMMA: Quick Melee + Mask Wipe on same button](/../../releases/tag/qm-mw-sb)** - Checks what your Quick Melee button is, assigns Mask Wipe on same button.
 * **[GAMMA: Realistic mercenaries (Joke)](/../../releases/tag/real-mercs)** - Don't smoke russian tobacco near mercs. They don't like that.
 * **[GAMMA: Visible Artefacts](/../../releases/tag/visible-artis)** - A blueprint for making Artefacts permanently Visible without a detector.
 
