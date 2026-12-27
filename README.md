@@ -11,7 +11,7 @@
 * **[UI Fixes](/../../releases/tag/ui-fixes)** - Small project to fix several UI bugs and issues from Default Anomaly. Fixes them in GAMMA as well.
 
 ### Currently Testing
-* **[GAMMA: Patches in a Wallet](/../../releases/tag/patches-in-a-wallet)** - Patches go in a wallet without it being a separate container.
+* **[GAMMA: Inventory Organizers (Patches in a Wallet)](/../../releases/tag/patches-in-a-wallet)** - Docs go in a Docs folder; Patches go in a wallet without it being a separate container.
 * **[Dynamic Inventory Stacker](/../../releases/tag/DRAS)** - Iterates inventory in stacks instead of individual items one-by-one.
 
 ### G.A.M.M.A Fixes
