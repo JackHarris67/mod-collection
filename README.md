@@ -6,13 +6,11 @@
 * **[Companion Spotters](/../../releases/tag/spotter)** - Forces companions to look in same direction Player is looking at. Detects Enemies sneaking up on the player. Makes Companions rethink their pathing if its too close to the player.
 * **[Dynamic Armor Weight - Equipped Armor Weight reduction](/../../releases/tag/dynamic-armor-weight)** - Dynamically controls Equipped Armor/Helmet/Belt Attachments weight reduction.
 * **[Fix All Ladders - Dismount System](/../../releases/tag/ladders-fix)** - Allows Player to dismount safely from the ladder by pressing USE button.
-* **[Phantoms (Apparitions / Psy Ghosts) fix](/../../releases/tag/psy-ghost-fix)** - Deletes Psy Ghosts being stuck on the player.
 * **[Smart Melee Targeting](/../../releases/tag/smart-melee)** - Projects multiple rays when attacking with Melee for much easier target aquisition.
 * **[UI Fixes](/../../releases/tag/ui-fixes)** - Small project to fix several UI bugs and issues from Default Anomaly. Fixes them in GAMMA as well.
 
 ### Currently Testing
 * **[GAMMA: Inventory Organizers (Patches in a Wallet)](/../../releases/tag/patches-in-a-wallet)** - Docs go in a Docs folder; Patches go in a wallet without it being a separate container.
-* **[Dynamic Inventory Stacker](/../../releases/tag/DRAS)** - Iterates inventory in stacks instead of individual items one-by-one.
 
 ### G.A.M.M.A Fixes
 * **[GAMMA Fix: Fanatic Tutorial / Training Day](/../../releases/tag/fanatic-fix)** - Fixes 0.9.5 GAMMA bug of Training Day not working correctly.
@@ -23,19 +21,16 @@
 * **[GAMMA: Duck S](/../../releases/tag/duck-s)** - Custom animated GIF of a Duck shacking its Butt. Doesn't do anything on its own.
 * **[GAMMA: Hide Clock (Keep Minimap)](/../../releases/tag/hide-clock)** - Hides clock in the corner of the screen. Default GAMMA UI only.
 * **[GAMMA: IED by Hotkey](/../../releases/tag/IED-hotkey)** - Simple script to use dedicated Hotkey to pick a Mine without opening Inventory in GAMMA.
-* **[GAMMA: Inverted NPC Loot Claim Remade](/../../releases/tag/inverted_loot_claim)** - Took "Loot Claim" and made it so Player protects his kills while other NPCs only loot theirs.
 * **[GAMMA: Perkifact Rebalance + Passive Artefact Detect module](/../../releases/tag/perkifacts-rebalance)** - Rebalances and Fixes broken Perkifacts in GAMMA. Read the Description for details.
 * **[GAMMA: Quick Melee + Mask Wipe on same button](/../../releases/tag/qm-mw-sb)** - Checks what your Quick Melee button is, assigns Mask Wipe on same button.
 * **[GAMMA: Realistic mercenaries (Joke)](/../../releases/tag/real-mercs)** - Don't smoke russian tobacco near mercs. They don't like that.
 * **[GAMMA: Visible Artefacts](/../../releases/tag/visible-artis)** - A blueprint for making Artefacts permanently Visible without a detector.
 
 ### The Rest
-* **[Army Warehouse Firehose disabler](/../../releases/tag/aw-firehose)** - Script that finds and deletes a specific Bugged Stash in AW.
-* **[Dynamic Inventory Stacker](/../../releases/tag/DRAS)** - Iterates inventory in stacks instead of individual items one-by-one.
 * **[Organizational Pouch](/../../releases/tag/org-pouch)** - Mod adding a custom pouch to store stuff in and carry in the inventory. Uses default assets. Needs polish.
 * **[Remove Signal Flares in Red Forest, Limansk and Zaton](/../../releases/tag/rf-lim-flares)** - Script disabling Signal Flares to remove Light Flickering on each Quickload of those maps.
-* **[Smart Crouch](/../../releases/tag/smart-crouch)** - Edit of the mod above. Hybrid Crouch with no performance cost and dynamic Crouch Button checker.
-* **[Smart Sprint](/../../releases/tag/smart-sprint)** - RDR2/KCD2 style Hybrid Sprint with no performance cost and dynamic Sprint Button checker.
+* **[Smart Movement / Lean & Crouch sprint cancel](/../../releases/tag/smart-movement)** - Combination of previous "Smart sprint" "Smart crouch" with addition of sprint canceling Lean and Crouch.
+
 * **[Smart Standdown](/../../releases/tag/smart-standdown)** - Makes nearby angry Neutrals/Friendlies calm down if Player holsters the gun.
 
 ### Completely obsolete due to being already in GAMMA
@@ -54,7 +49,13 @@
 
 * **[LMG Fixes](/../../releases/tag/lmg-fixes)** - Makes LMGs operate normally and NPCs to jump out of them when threatened.
 
-
+### Completely obsolete for other reasons
+* **[Army Warehouse Firehose disabler](/../../releases/tag/aw-firehose)** - Script that finds and deletes a specific Bugged Stash in AW.
+* **[Dynamic Inventory Stacker](/../../releases/tag/DRAS)** - Iterates inventory in stacks instead of individual items one-by-one.
+* **[Phantoms (Apparitions / Psy Ghosts) fix](/../../releases/tag/psy-ghost-fix)** - Deletes Psy Ghosts being stuck on the player.
+* **[Smart Crouch](/../../releases/tag/smart-crouch)** - Edit of the mod above. Hybrid Crouch with no performance cost and dynamic Crouch Button checker.
+* **[Smart Sprint](/../../releases/tag/smart-sprint)** - RDR2/KCD2 style Hybrid Sprint with no performance cost and dynamic Sprint Button checker.
+* **[GAMMA: Inverted NPC Loot Claim Remade](/../../releases/tag/inverted_loot_claim)** - Took "Loot Claim" and made it so Player protects his kills while other NPCs only loot theirs.
 
 ### Modding Tools
 * **[Animpoint Scan](/../../releases/tag/animpoint-scan)** - Tool to scan animpoints within 10m on Y press.
