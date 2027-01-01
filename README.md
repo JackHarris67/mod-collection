@@ -13,6 +13,7 @@
 * **[GAMMA: Inventory Organizers (Patches in a Wallet)](/../../releases/tag/patches-in-a-wallet)** - Docs go in a Docs folder; Patches go in a wallet without it being a separate container.
 
 ### G.A.M.M.A Fixes
+* **[GAMMA: Persistent Hideout Radio](/../../releases/tag/hideout-radio)** - Fixes radios resetting and turning off when you leave the map.
 * **[GAMMA Fix: Fanatic Tutorial / Training Day](/../../releases/tag/fanatic-fix)** - Fixes 0.9.5 GAMMA bug of Training Day not working correctly.
 
 ### Mods only working with G.A.M.M.A
